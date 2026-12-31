@@ -1,0 +1,9 @@
+{
+  "category": "applications",
+  "name": "Cosmic Markdown Reader",
+  "description": "Standalone COSMIC Markdown reader with Mermaid and PlantUML diagrams (MIT)",
+  "repo": "https://github.com/read-flow/cosmic-markdown-reader",
+  "icon": "https://github.com/read-flow/cosmic-markdown-reader/raw/main/cosmic-markdown-reader/resources/io.github.read_flow.CosmicMarkdownReader.svg",
+  "developer": "Peterpaul",
+  "ai_usage": "generated"
+}
